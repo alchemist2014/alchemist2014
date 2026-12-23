@@ -3,7 +3,8 @@
 Independent researcher working on computational mathematics, combinatorial number theory and
 AI-assisted scientific discovery — and on what it takes to check that work.
 
-**ORCID:** [0009-0006-2122-6991](https://orcid.org/0009-0006-2122-6991) ·
+**Website:** [alchemist2014.github.io](https://alchemist2014.github.io/) · **ORCID:** [0009-0006-2122-6991](https://orcid.org/0009-0006-2122-6991) ·
+**Google Scholar:** [profile](https://scholar.google.com/citations?user=DAL8p6wAAAAJ) ·
 **OEIS:** [User:Jamar_Johnson](https://oeis.org/wiki/User:Jamar_Johnson) ·
 **SSRN:** [Distributed Ledger Technologies in Megaproject Delivery](https://doi.org/10.2139/ssrn.5857542)
 
