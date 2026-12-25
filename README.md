@@ -10,7 +10,8 @@ AI-assisted scientific discovery — and on what it takes to check that work.
 **Semantic Scholar:** [author 2599216034](https://www.semanticscholar.org/author/2599216034) ·
 **Academia.edu:** [Jamar Johnson](https://independent.academia.edu/JamarJohnson) ·
 **LinkedIn:** [jamarjohnson86](https://www.linkedin.com/in/jamarjohnson86/)
-**Wikidata:** [Q143011118](https://www.wikidata.org/wiki/Q143011118)
+**Wikidata:** [Q143011118](https://www.wikidata.org/wiki/Q143011118) ·
+**OpenReview:** [~Jamar_Johnson1](https://openreview.net/profile?id=~Jamar_Johnson1)
 
 ## What is here
 
