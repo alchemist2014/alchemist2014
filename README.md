@@ -7,6 +7,9 @@ AI-assisted scientific discovery — and on what it takes to check that work.
 **Google Scholar:** [profile](https://scholar.google.com/citations?user=DAL8p6wAAAAJ) ·
 **OEIS:** [User:Jamar_Johnson](https://oeis.org/wiki/User:Jamar_Johnson) ·
 **SSRN:** [Distributed Ledger Technologies in Megaproject Delivery](https://doi.org/10.2139/ssrn.5857542)
+**Semantic Scholar:** [author 2599216034](https://www.semanticscholar.org/author/2599216034) ·
+**Academia.edu:** [Jamar Johnson](https://independent.academia.edu/JamarJohnson) ·
+**LinkedIn:** [jamarjohnson86](https://www.linkedin.com/in/jamarjohnson86/)
 
 ## What is here
 
