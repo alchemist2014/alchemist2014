@@ -12,6 +12,7 @@ AI-assisted scientific discovery — and on what it takes to check that work.
 **LinkedIn:** [jamarjohnson86](https://www.linkedin.com/in/jamarjohnson86/)
 **Wikidata:** [Q143011118](https://www.wikidata.org/wiki/Q143011118) ·
 **OpenReview:** [~Jamar_Johnson1](https://openreview.net/profile?id=~Jamar_Johnson1)
+**Loop:** [1411045](https://loop.frontiersin.org/people/1411045/overview) · **Synapse:** [A5165068269](https://synapsesocial.com/authors/A5165068269)
 
 ## What is here
 
